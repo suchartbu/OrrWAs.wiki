@@ -1,6 +1,6 @@
 Welcome to OrrWAs.
 
-OrrWAs is Web Application Management
+OrrWPs is Web Application Structure
 
 * [[Basic Info|Basic Info]]
 

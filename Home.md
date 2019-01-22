@@ -1,5 +1,6 @@
-Welcome to the OrrWAs wiki!(Thai)
+Welcome to OrrWAs.
 
+OrrWAs is Web Application Management
 
 * [[Basic Info|Basic Info]]
 
